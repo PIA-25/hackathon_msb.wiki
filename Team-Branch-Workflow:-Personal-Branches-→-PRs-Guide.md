@@ -125,7 +125,7 @@ TO:   game
 ### AI worker:
 
 ```
-FROM: ai-theebsm
+FROM: ai-<user-name>
 TO:   ai
 ```
 
@@ -144,28 +144,28 @@ Before starting new work:
 ### Backend:
 
 ```bash
-git checkout backend-Nasaonsteroids
+git checkout backend-<user-name>
 git pull origin backend
 ```
 
 ### Frontend:
 
 ```bash
-git checkout frontend-Fredrikrudden
+git checkout frontend-<user-name>
 git pull origin frontend
 ```
 
 ### Game:
 
 ```bash
-git checkout game-Turillin
+git checkout game-<user-name>
 git pull origin game
 ```
 
 ### AI:
 
 ```bash
-git checkout ai-theebsm
+git checkout ai-<user-name>
 git pull origin ai
 ```
 
