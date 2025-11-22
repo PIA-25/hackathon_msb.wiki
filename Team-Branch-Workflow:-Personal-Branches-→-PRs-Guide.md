@@ -30,8 +30,8 @@ main
 ### ✔ Always work inside **your personal branch**, for example:
 
 ```
-backend-Nasaonsteroids
-frontend-Fredrikrudden
+backend-<user-name>
+frontend-<user-name>
 ```
 
 ### ✔ Always create PRs into the correct main branch:
@@ -56,7 +56,7 @@ This is the most important part — follow these steps *exactly*.
 Example:
 
 ```bash
-git checkout backend-Nasaonsteroids
+git checkout backend-<user-name>
 git pull
 ```
 
