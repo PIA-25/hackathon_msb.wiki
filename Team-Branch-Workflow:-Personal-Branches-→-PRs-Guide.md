@@ -104,21 +104,21 @@ Examples:
 ### Backend worker:
 
 ```
-FROM: backend-Saioda42
+FROM: backend-<user-name>
 TO:   backend
 ```
 
 ### Frontend worker:
 
 ```
-FROM: frontend-Fredrikrudden
+FROM: frontend-<user-name>
 TO:   frontend
 ```
 
 ### Game worker:
 
 ```
-FROM: game-Turillin
+FROM: game-<user-name>
 TO:   game
 ```
 
