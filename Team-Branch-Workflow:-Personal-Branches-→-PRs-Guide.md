@@ -222,13 +222,13 @@ git push
 
 ---
 
-# ## **Fredrikrudden**
+# ## **Fredrikudden**
 
 ### **Personal Branches:**
 
 ```
-frontend-Fredrikrudden
-game-Fredrikrudden
+frontend-Fredrikudden
+game-Fredrikudden
 ```
 
 ### **PR Targets:**
@@ -241,7 +241,7 @@ game
 ### **Frontend Workflow:**
 
 ```bash
-git checkout frontend-Fredrikrudden
+git checkout frontend-Fredrikudden
 git pull
 git pull origin frontend
 git add .
@@ -252,7 +252,7 @@ git push
 ### **Game Workflow:**
 
 ```bash
-git checkout game-Fredrikrudden
+git checkout game-Fredrikudden
 git pull
 git pull origin game
 git add .
