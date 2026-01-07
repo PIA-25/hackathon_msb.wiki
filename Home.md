@@ -37,5 +37,5 @@ Developer
 
 ```Python
 Please explore the different tabs especially Project & Wiki.
-Mvh Philip & Madde 
+Mvh Madde 
 ```
